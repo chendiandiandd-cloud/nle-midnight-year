@@ -1,0 +1,51 @@
+{
+  "size": [
+    1280,
+    720
+  ],
+  "frames": 870,
+  "fps": 30,
+  "words": [
+    "As (2026) draws to its close",
+    "How should I learn to say goodbye?",
+    "Reflecting on 2026",
+    "I can let you go without much reluctance.",
+    "2027 is the new blank page."
+  ],
+  "name": "时光倒拨·午夜倒序年记",
+  "slug": "nle-midnight-year",
+  "qa": [
+    14,
+    117,
+    280,
+    482,
+    660,
+    810
+  ],
+  "slots": 17,
+  "keys": [
+    "inputs",
+    "audio",
+    "cycle",
+    "words"
+  ],
+  "decode": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}
